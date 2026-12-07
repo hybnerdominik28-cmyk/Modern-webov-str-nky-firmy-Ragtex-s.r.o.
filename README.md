@@ -1,18 +1,17 @@
 # Moderní web Ragtex s.r.o.
 
-Statická první verze moderního firemního webu.
+První responzivní verze webu pro firmu Ragtex s.r.o.
 
-## Obsah
+## Součásti
 
-- Responzivní úvodní stránka
-- Sekce nabídky, využití, o firmě a kontaktů
-- Mobilní menu
-- Mobilní i desktopní vzhled
-- Základní SEO metadata
+- moderní úvodní stránka,
+- nabídka a použití,
+- sekce o firmě,
+- kontakty a odkaz pro poptávku e-mailem na `ragtex@volny.cz`,
+- mobilní menu,
+- základní SEO a responzivní design.
 
-## Náhled lokálně
-
-Otevřete soubor `index.html` přímo v prohlížeči nebo spusťte:
+## Náhled
 
 ```bash
 python3 -m http.server 8080
@@ -20,6 +19,10 @@ python3 -m http.server 8080
 
 Poté otevřete `http://localhost:8080`.
 
-## Publikování přes GitHub Pages
+## GitHub Pages
 
-Po případném schválení prvního návrhu lze nastavit Pages v `Settings → Pages → Deploy from a branch → main / (root)`.
+Nastavení: `Settings → Pages → Deploy from a branch → main / (root)`.
+
+## Poznámka
+
+Před zveřejněním ověřte telefon, e-mail, adresu, sortiment, používání loga a fotografie. Aktuální verze používá pouze vlastní grafickou ilustraci a neobsahuje nepřevzaté firemní fotografie.
