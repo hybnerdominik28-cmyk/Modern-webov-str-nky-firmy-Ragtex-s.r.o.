@@ -1,15 +1,15 @@
 # Moderní web Ragtex s.r.o.
 
-První responzivní verze webu pro firmu Ragtex s.r.o.
+Přátelsky laděná responzivní prezentace zaměřená především na výrobní firmy a provozy.
 
-## Součásti
+## Obsah
 
-- moderní úvodní stránka,
-- nabídka a použití,
-- sekce o firmě,
-- kontakty a odkaz pro poptávku e-mailem na `ragtex@volny.cz`,
-- mobilní menu,
-- základní SEO a responzivní design.
+- nabídka čisticích a lešticích textilií,
+- využití ve výrobních firmách, strojírenských provozech, autodílnách a řemeslných dílnách,
+- osobnější a přístupnější texty,
+- vlastní originální SVG ilustrace v `assets/`,
+- poptávka e-mailem na `ragtex@volny.cz`,
+- mobilní menu a animace při scrollování.
 
 ## Náhled
 
@@ -23,6 +23,8 @@ Poté otevřete `http://localhost:8080`.
 
 Nastavení: `Settings → Pages → Deploy from a branch → main / (root)`.
 
-## Poznámka
+## Fotografie a licence
 
-Před zveřejněním ověřte telefon, e-mail, adresu, sortiment, používání loga a fotografie. Aktuální verze používá pouze vlastní grafickou ilustraci a neobsahuje nepřevzaté firemní fotografie.
+Ve veřejně dohledatelném obsahu oficiálního webu nebyla nalezena volně použitelná galerie fotografií. Proto tato verze nepřebírá cizí fotografie; obsahuje vlastní vektorové ilustrace. Pokud Ragtex poskytne fotografie nebo potvrdí jejich použití, lze je později přidat do `assets/`.
+
+Před zveřejněním ověřte kontaktní údaje, texty a firemní tvrzení.

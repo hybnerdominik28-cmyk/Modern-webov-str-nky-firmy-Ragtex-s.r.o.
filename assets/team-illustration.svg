@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 390" role="img" aria-labelledby="title desc">
+  <title id="title">Přátelská spolupráce</title><desc id="desc">Originální barevná vektorová ilustrace dvou lidí, kteří společně připravují balík textilií.</desc>
+  <rect x="15" y="15" width="530" height="360" rx="36" fill="#f0e9dc"/>
+  <circle cx="432" cy="88" r="43" fill="#f2c99e"/>
+  <path d="M54 305c76-33 137-39 228-16 73 18 143 16 224-17v103H54z" fill="#d9e5d7"/>
+  <path d="M90 278c0-63 25-98 68-98s68 35 68 98v50H90z" fill="#6c8c75"/>
+  <circle cx="158" cy="140" r="38" fill="#d69b72"/>
+  <path d="M119 142c-4-40 16-65 48-65 26 0 43 17 45 45-19-3-31-12-40-26-12 18-29 31-53 34z" fill="#403c36"/>
+  <path d="M224 286c0-72 27-109 74-109s74 37 74 109v42H224z" fill="#e58b68"/>
+  <circle cx="298" cy="144" r="40" fill="#e2ad87"/>
+  <path d="M257 137c2-37 23-59 52-59 29 0 48 19 49 51-18-5-34-16-43-30-13 18-33 31-58 38z" fill="#57483e"/>
+  <path d="M164 232c35-21 73-25 113-13" fill="none" stroke="#d69b72" stroke-width="17" stroke-linecap="round"/>
+  <path d="M300 226c-27-12-51-15-72-9" fill="none" stroke="#e2ad87" stroke-width="17" stroke-linecap="round"/>
+  <path d="M178 253l118-7 32 64-126 11z" fill="#fffdf7" stroke="#d6d3c8" stroke-width="4"/>
+  <path d="M197 253l97-6 28 39-116 5z" fill="#bfd3c4"/>
+  <path d="M210 257l74-5" stroke="#edf2e8" stroke-width="5" stroke-linecap="round"/>
+  <g fill="#55745e"><path d="M82 112c19-25 41-31 63-25-10 21-31 31-63 25z"/><path d="M74 139c9-25 27-39 53-39-2 22-19 35-53 39z"/></g>
+  <path d="M85 148c15-29 31-43 49-49" fill="none" stroke="#55745e" stroke-width="4" stroke-linecap="round"/>
+  <path d="M385 226c20-27 42-34 66-26-10 21-31 31-66 26z" fill="#8ba78e"/><path d="M405 249c10-25 27-39 53-39-2 22-19 35-53 39z" fill="#8ba78e"/>
+  <path d="M399 260c15-29 31-43 49-49" fill="none" stroke="#55745e" stroke-width="4" stroke-linecap="round"/>
+</svg>
